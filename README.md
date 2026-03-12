@@ -1,0 +1,1 @@
+# 1-2_Sieci_neuronowe
